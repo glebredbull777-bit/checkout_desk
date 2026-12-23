@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оформление заказа</title>
+  <link rel="stylesheet" href="checkout.css">
+  <script src="checkout.js" defer></script>
+</head>
+<body>
+  <div class="page">
+
+    <!-- Шапка -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="logo" href="#">
+          <span class="logo-icon">
+            <img src="assets/checkout/logo-icon.svg" alt="">
+            <img class="logo-plane" src="assets/checkout/logo-plane.png" alt="">
+          </span>
+          <img class="logo-word" src="assets/checkout/logo-wordmark.svg" alt="Ozon Travel">
+        </a>
+
+        <div class="user-widget">
+          <div class="user-pill">
+            <span class="badge-miles">
+              <img class="white-ic" src="assets/checkout/ic-miles-filled.svg" alt="">
+              800
+            </span>
+            <span class="pill-sep"></span>
+            <span class="badge-ultra">Ultra</span>
+          </div>
+          <span class="user-avatar">
+            <img src="assets/checkout/avatar-fit.png" alt="">
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Контент -->
+    <main class="checkout">
+
+      <!-- Левая колонка -->
+      <div class="col-left">
+
+        <section class="card info">
+          <div class="info-head">
+            <div class="info-titles">
+              <h1>Отель Ski Inn Hotel Rosa Khutor, 4*</h1>
+              <p>Фрунзенский район, ул. Салова, д. 61 корп. 5, Сочи, Россия</p>
+            </div>
+            <span class="timer-badge">Оплатите заказ <span id="timer">00:14:20</span></span>
+          </div>
+
+          <div class="info-box">
+            <div class="box-row separated">
+              <img class="row-ic dim40" src="assets/checkout/ic-calendar.svg" alt="">
+              <div class="box-text">
+                <p class="row-title">5 – 7 августа, 2 ночи</p>
+                <p class="row-sub">Заселение после 14:00, выезд до 12:00</p>
+              </div>
+            </div>
+            <div class="box-row">
+              <img class="row-ic" src="assets/checkout/ic-return.svg" alt="">
+              <p class="row-title green">Бесплатная отмена до 1 июля</p>
+              <img class="row-chevron dim20" src="assets/checkout/ic-chevron-right.svg" alt="">
+            </div>
+          </div>
+        </section>
+
+        <section class="card room">
+          <div class="room-col">
+            <h2>Ваш номер</h2>
+            <ul class="room-list">
+              <li>
+                <img class="row-ic dim40" src="assets/checkout/ic-bedclothes.svg" alt="">
+                <p class="row-title">Стандарт с видом на океан</p>
+              </li>
+              <li>
+                <img class="row-ic dim40" src="assets/checkout/ic-menu.svg" alt="">
+                <p class="row-title">Без питания</p>
+              </li>
+              <li class="two">
+                <img class="row-ic dim40" src="assets/checkout/ic-person.svg" alt="">
+                <div class="box-text">
+                  <p class="row-title">Леонид Агутин</p>
+                  <p class="row-sub">Гость, на которого оформляется бронирование</p>
+                </div>
+              </li>
+              <li class="two">
+                <img class="row-ic dim40" src="assets/checkout/ic-together.svg" alt="">
+                <div class="box-text">
+                  <p class="row-title">2 взрослых</p>
+                  <p class="row-sub">Общее количество гостей</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="room-photo">
+            <img src="assets/checkout/room-rocket.png" alt="Номер">
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Оплата -->
+      <aside class="card payment">
+        <h2 class="pay-title">Способ оплаты</h2>
+
+        <div class="pay-scroll">
+
+          <div class="pay-card">
+            <span class="pay-badge">
+              <img class="white-ic" src="assets/checkout/ic-percent-white.svg" alt="">
+              <span>- 1 277 ₽</span>
+            </span>
+            <div class="pay-frame active">
+              <div class="chip chip-ozon">
+                <img class="chip-bank-logo" src="assets/checkout/ozon-bank.svg" alt="Ozon Банк">
+                <img class="chip-heart" src="assets/checkout/ic-heart-white.svg" alt="">
+              </div>
+            </div>
+          </div>
+
+          <div class="pay-card">
+            <span class="pay-badge">
+              <img class="white-ic" src="assets/checkout/ic-percent-white.svg" alt="">
+              <span>- 1 400 ₽</span>
+            </span>
+            <div class="pay-frame">
+              <div class="chip chip-credit">
+                <img class="chip-credit-logo" src="assets/checkout/ozon-credit.svg" alt="Ozon Рассрочка">
+                <img class="chip-heart" src="assets/checkout/ic-heart-card.svg" alt="">
+              </div>
+            </div>
+          </div>
+
+          <div class="pay-card">
+            <span class="pay-badge">
+              <img class="white-ic" src="assets/checkout/ic-percent-white-solid.svg" alt="">
+              <span>- 1 400 ₽</span>
+            </span>
+            <div class="pay-frame yellow">
+              <div class="chip chip-installment">
+                <img src="assets/checkout/ic-installment.svg" alt="">
+                <p>Ozon Рассрочка</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pay-card">
+            <div class="pay-frame">
+              <div class="chip chip-bank black">
+                <span class="bank-logo">
+                  <img class="mark" src="assets/checkout/bank-logo-mark.svg" alt="">
+                  <img class="text" src="assets/checkout/bank-logo-text.svg" alt="">
+                </span>
+                <span class="bank-row">
+                  <span>** 1234</span>
+                  <img src="assets/checkout/card-pay-system.svg" alt="">
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pay-card">
+            <div class="pay-frame">
+              <div class="chip chip-bank green">
+                <span class="bank-logo">
+                  <img class="mark" src="assets/checkout/bank-logo-mark.svg" alt="">
+                  <img class="text" src="assets/checkout/bank-logo-text.svg" alt="">
+                </span>
+                <span class="bank-row">
+                  <span>** 1234</span>
+                  <img src="assets/checkout/card-pay-system.svg" alt="">
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pay-card">
+            <div class="pay-frame">
+              <div class="chip chip-new">
+                <img class="dim40" src="assets/checkout/ic-card-add.svg" alt="">
+                <p>Новая карта</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="disclaimer">
+          <img class="disc-ic" src="assets/checkout/ic-card.svg" alt="">
+          <div class="disc-text">
+            <p>Бронируйте сейчас — оплачивайте позже<br>с кредитной Ozon Картой</p>
+            <a href="#">Узнать условия</a>
+          </div>
+        </div>
+
+        <div class="pay-cells">
+          <div class="cell cell-promo">
+            <img class="row-ic dim40" src="assets/checkout/ic-percent-white-2.svg" alt="">
+            <div class="box-text">
+              <p class="row-title">Ввести промокод</p>
+              <p class="row-sub">Он применится вместо миль и звёзд</p>
+            </div>
+            <img class="cell-chevron dim40" src="assets/checkout/ic-chevron-right-2.svg" alt="">
+          </div>
+          <div class="cell cell-miles">
+            <img class="row-ic" src="assets/checkout/ic-miles.svg" alt="">
+            <p class="row-title">Списать 500 миль</p>
+            <img class="toggle" src="assets/checkout/toggle.svg" alt="">
+          </div>
+        </div>
+
+        <div class="pay-divider"></div>
+
+        <div class="pay-totals">
+          <div class="t-rows">
+            <div class="t-row">
+              <p class="t-name">1 номер/2 ночи</p>
+              <p class="t-price">14 625 ₽</p>
+            </div>
+            <div class="t-row">
+              <span class="t-discount">
+                <p class="t-name">Ваша скидка</p>
+                <img class="dim40" src="assets/checkout/ic-chevron-right-s.svg" alt="">
+              </span>
+              <p class="t-price">−400 ₽</p>
+            </div>
+          </div>
+          <div class="t-total">
+            <p>Итого</p>
+            <p class="t-sum">14 225 ₽</p>
+          </div>
+          <div class="t-note">
+            <p>Без Ozon Банка</p>
+            <p>24 000 ₽</p>
+          </div>
+        </div>
+
+        <div class="pay-btn-wrap">
+          <button class="pay-btn" type="button">Оплатить</button>
+        </div>
+
+        <div class="pay-promo">
+          <span>Начислим</span>
+          <span class="promo-badge">
+            <img src="assets/checkout/ic-miles.svg" alt="">
+            +138
+          </span>
+        </div>
+
+        <button class="pay-collapse" type="button" aria-label="Свернуть">
+          <img class="dim40" src="assets/checkout/ic-disclosure.svg" alt="">
+        </button>
+      </aside>
+
+    </main>
+  </div>
+
+  <!-- Снэкбар -->
+  <div class="snackbar-wrap">
+    <div class="snackbar">
+      <span class="sn-ic">
+        <img src="assets/checkout/snackbar-logo.svg" alt="">
+      </span>
+      <span class="sn-text">
+        <p class="sn-title">Кредитная Ozon Карта</p>
+        <p class="sn-sub">До 80 дней без процентов</p>
+      </span>
+      <button class="sn-btn" type="button">Условия</button>
+    </div>
+  </div>
+</body>
+</html>
